@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>max cart ecommerce</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        header {
+            background: #2874f0;
+            padding: 15px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header input {
+            width: 40%;
+            padding: 8px;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .banner img {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 22px;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .card {
+            width: 200px;
+            background: white;
+            border-radius: 10px;
+            text-align: center;
+            padding: 15px;
+            margin: 10px;
+            box-shadow: 0px 0px 8px gray;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #2874f0;
+            color: white;
+            padding: 8px;
+            border: none;
+            width: 100%;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0a59cf;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>maxcart</h1>
+        <input type="text" placeholder="Search for products...">
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <img src="https://via.placeholder.com/1200x350?text=Ecommerce+Banner" alt="Banner">
+    </section>
+
+    <!-- Product Section -->
+    <h2 class="section-title">big billion day sale</h2>
+    <section class="products">
+
+        <div class="card">
+            <img src="images/smartphone.jpg" alt="Product 1">
+            <h3>Smartphone</h3>
+            <p>Price: ₹12,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/earpods.jpg" alt="Product 2">
+            <h3>ear pods</h3>
+            <p>Price: ₹1,299</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/shirt.jpg" alt="Product 3">
+            <h3>shirt</h3>
+            <p>Price: ₹899</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="images/bluetooth.jpg" alt="Product 4">
+            <h3>Bluetooth Speaker</h3>
+            <p>Price: ₹1,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </section>
+
+</body>
+</html>
